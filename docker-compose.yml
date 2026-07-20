@@ -1,0 +1,16 @@
+# Run the portfolio locally with:  docker compose up --build
+# Then open http://localhost:8000
+
+services:
+  app:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      APP_ENV: local
+      APP_DEBUG: "true"
+      DB_CONNECTION: sqlite
+      ADMIN_PASSWORD: admin123
+    volumes:
+      - .:/app
+      - /app/vendor

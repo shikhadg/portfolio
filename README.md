@@ -1,10 +1,13 @@
 # Shikha Singh — Developer Portfolio
 
+![tests](https://github.com/shikhadg/portfolio/actions/workflows/tests.yml/badge.svg)
+
 A **Laravel 12** portfolio application built to showcase backend engineering skills —
 clean MVC architecture, Eloquent models, a database-backed contact form, a protected
-admin dashboard, and a public REST API.
+admin dashboard, a public REST API, a **PHPUnit** test suite and **GitHub Actions CI**.
 
 🔗 **Live (static build):** https://shikhadg.github.io/portfolio
+📗 **API docs:** https://shikhadg.github.io/portfolio/api.html
 👩‍💻 **Author:** Shikha Singh · Backend Software Engineer (PHP · Laravel · LAMP)
 
 ---
@@ -17,6 +20,8 @@ admin dashboard, and a public REST API.
 | **Contact form** | Validated submissions persisted to MySQL/SQLite via Eloquent |
 | **Admin dashboard** | Session-guarded `/admin` — read / mark / delete contact messages |
 | **REST API** | `GET /api/projects`, `GET /api/projects/{slug}`, `GET /api/health` (JSON) |
+| **Tests + CI** | 12 PHPUnit feature tests, run on every push via GitHub Actions |
+| **Docker** | `Dockerfile` + `docker-compose.yml` — `docker compose up --build` |
 | **Architecture** | Controllers · Models · Migrations · Seeders · custom Middleware · config |
 
 ## 🧱 Tech stack
@@ -86,6 +91,20 @@ curl http://127.0.0.1:8000/api/projects
 curl http://127.0.0.1:8000/api/projects/medhiwa
 curl http://127.0.0.1:8000/api/health
 ```
+
+### Running the tests
+```bash
+php artisan test
+```
+12 feature tests cover the REST API, the contact form (validation + persistence) and the
+admin dashboard (auth guard, login, delete). They run automatically on every push through
+`.github/workflows/tests.yml`.
+
+### Docker
+```bash
+docker compose up --build
+```
+Then open **http://localhost:8000** (migrations + seed run automatically on start).
 
 ### Using MySQL instead of SQLite
 Edit `.env`:

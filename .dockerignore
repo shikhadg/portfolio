@@ -1,0 +1,11 @@
+.git
+.github
+vendor
+node_modules
+docs
+storage/logs/*
+database/*.sqlite
+.env
+.env.backup
+Thumbs.db
+.DS_Store

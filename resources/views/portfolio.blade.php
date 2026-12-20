@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Shikha Singh — Software Engineer | PHP · Laravel · Backend</title>
-  <meta name="description" content="Backend Software Engineer with 3+ years building scalable web apps with PHP, Laravel & the LAMP stack." />
+  <meta name="description" content="Full Stack Software Engineer with 3.5+ years building production web apps with PHP/Laravel, Node.js/TypeScript, React and AWS." />
 
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%236366f1'/%3E%3Ctext x='50' y='68' font-size='52' font-family='Arial' font-weight='bold' fill='white' text-anchor='middle'%3ESS%3C/text%3E%3C/svg%3E" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -45,11 +45,11 @@
         <div class="hero-copy reveal">
           <p class="eyebrow"><span class="status-dot"></span> Available for opportunities</p>
           <h1 class="hero-title">Hi, I'm <span class="grad-text">Shikha Singh</span></h1>
-          <h2 class="hero-sub">Backend Software Engineer <span class="rotator" id="rotator" aria-hidden="true"></span></h2>
+          <h2 class="hero-sub">Full Stack Software Engineer <span class="rotator" id="rotator" aria-hidden="true"></span></h2>
           <p class="hero-desc">
-            I design, build and scale web applications with <strong>PHP, Laravel &amp; the LAMP stack</strong> —
-            crafting secure REST APIs, optimizing MySQL &amp; PostgreSQL, and deploying to AWS.
-            3+ years turning complex requirements into fast, reliable backends.
+            I build production web platforms end to end with <strong>PHP/Laravel and Node.js/TypeScript</strong> on the backend
+            and <strong>React</strong> on the frontend — secure REST APIs, MySQL &amp; PostgreSQL, deployed on AWS.
+            3.5+ years turning complex requirements into fast, reliable products.
           </p>
           <div class="hero-cta">
             <a href="#projects" class="btn btn-primary">View My Work</a>
@@ -73,11 +73,11 @@
         <div class="hero-visual reveal">
           <div class="avatar-card">
             <div class="avatar-ring"><div class="avatar">SS</div></div>
-            <div class="chip chip-1">PHP</div>
-            <div class="chip chip-2">Laravel</div>
-            <div class="chip chip-3">MySQL</div>
+            <div class="chip chip-1">Laravel</div>
+            <div class="chip chip-2">Node.js</div>
+            <div class="chip chip-3">React</div>
             <div class="chip chip-4">AWS</div>
-            <div class="chip chip-5">REST API</div>
+            <div class="chip chip-5">TypeScript</div>
           </div>
           <div class="code-card" aria-hidden="true">
             <div class="code-head">
@@ -86,8 +86,8 @@
             </div>
             <pre class="code-body"><span class="c-key">$dev</span> = <span class="c-key">new</span> <span class="c-cls">Engineer</span>([
   <span class="c-str">'name'</span>   => <span class="c-str">'Shikha Singh'</span>,
-  <span class="c-str">'role'</span>   => <span class="c-str">'Backend Developer'</span>,
-  <span class="c-str">'stack'</span>  => [<span class="c-str">'Laravel'</span>, <span class="c-str">'PHP'</span>, <span class="c-str">'MySQL'</span>],
+  <span class="c-str">'role'</span>   => <span class="c-str">'Full Stack Engineer'</span>,
+  <span class="c-str">'stack'</span>  => [<span class="c-str">'Laravel'</span>, <span class="c-str">'Node.js'</span>, <span class="c-str">'React'</span>, <span class="c-str">'AWS'</span>],
   <span class="c-str">'exp'</span>    => <span class="c-num">3</span>,
   <span class="c-str">'focus'</span>  => <span class="c-str">'Scalable APIs'</span>,
 ]);</pre>
@@ -114,11 +114,11 @@
         </div>
         <div class="about-grid">
           <div class="about-text reveal">
-            <p>I'm a <strong>Backend Software Engineer</strong> with 3 years of experience designing, developing and maintaining scalable web applications. My core is the <strong>LAMP stack</strong> — PHP with Laravel, CakePHP and Phalcon — where I build RESTful APIs, apply clean <strong>OOP &amp; MVC architecture</strong>, and follow SOLID principles.</p>
-            <p>I care about <strong>performance</strong>: query optimization, indexing, backend refactoring and production support that keep systems fast under real load. I also work across <strong>AWS deployments, CI/CD pipelines and Agile</strong> delivery to ship reliably.</p>
+            <p>I'm a <strong>Full Stack Software Engineer</strong> with 3.5+ years of experience building production web applications across two stacks: <strong>PHP</strong> (Laravel, CakePHP, Phalcon) and <strong>JavaScript/TypeScript</strong> (Node.js, Express, React). I design REST APIs and database schemas, integrate third-party systems, and own features end to end — from the database to the API to the UI.</p>
+            <p>Currently I build <strong>Medhiwa</strong>, a healthcare platform used by 3,000+ active users — EHR, telephony and SMS integrations, real-time chat and an AWS migration. I care about <strong>performance</strong> (query optimization, indexing, refactoring) and ship with <strong>Docker, GitHub Actions CI/CD and Agile</strong> delivery. I also lead modules, review pull requests and guide junior developers.</p>
             <div class="about-tags">
-              <span>OOP &amp; MVC</span><span>SOLID</span><span>REST APIs</span>
-              <span>Query Optimization</span><span>AWS EC2 / S3</span><span>Agile / Scrum</span>
+              <span>Laravel</span><span>Node.js · TypeScript</span><span>React</span>
+              <span>REST APIs</span><span>AWS EC2 / S3 / Lambda / RDS</span><span>Agile / Scrum</span>
             </div>
           </div>
           <ul class="about-highlights reveal">
@@ -141,12 +141,12 @@
         <div class="skills-grid">
           @php
             $skillGroups = [
-              ['</>', 'Backend', ['PHP','Laravel','CakePHP','Phalcon','REST APIs','MVC','OOP','SOLID','Queues & Jobs']],
-              ['▤', 'Databases', ['MySQL','PostgreSQL','Query Optimization','Indexing','Schema Design','Normalization']],
-              ['◐', 'Frontend', ['HTML5','CSS3','Bootstrap','JavaScript (ES6+)','AJAX','jQuery','Vue.js','React']],
-              ['☁', 'Cloud & DevOps', ['AWS EC2','AWS S3','CI/CD Pipelines','Docker']],
-              ['✓', 'Testing & Tools', ['PHPUnit','Git','Postman','Debugging']],
-              ['⇄', 'Practices', ['Agile / Scrum','Code Reviews','Best Practices','Technical Docs']],
+              ['</>', 'Backend', ['PHP 8','Laravel','CakePHP','Phalcon','Node.js','Express.js','NestJS','TypeScript','REST APIs','Microservices','WebSockets','Queues & Jobs']],
+              ['◐', 'Frontend', ['React','Next.js','Redux','JavaScript (ES6+)','TypeScript','Vue.js','HTML5','CSS3','Bootstrap','jQuery / AJAX']],
+              ['☁', 'Cloud & DevOps', ['AWS EC2','AWS S3','AWS Lambda','AWS RDS','Docker','GitHub Actions CI/CD','Git']],
+              ['▤', 'Databases', ['MySQL 8','PostgreSQL','MongoDB','Eloquent ORM','Schema Design','Indexing','Query Optimization']],
+              ['⇄', 'Integrations & APIs', ['AdvancedMD EHR','RingCentral','Twilio','JWT','Laravel Sanctum','Postman']],
+              ['✓', 'Testing & Practices', ['PHPUnit','Jest','React Testing Library','MVC · OOP · SOLID','Agile / Scrum','Code Reviews']],
             ];
           @endphp
           @foreach ($skillGroups as [$icon, $title, $items])
@@ -173,13 +173,16 @@
           <div class="tl-item reveal">
             <div class="tl-dot"></div>
             <div class="tl-card">
-              <div class="tl-top"><h3>Software Developer</h3><span class="tl-date">2024 — Present</span></div>
+              <div class="tl-top"><h3>Software Developer — Full Stack</h3><span class="tl-date">Sep 2024 — Present</span></div>
               <p class="tl-org">Saman Technosys Pvt. Ltd. · Mumbai, India</p>
               <ul>
-                <li>Built backend for <b>10+ data-driven dashboards</b> serving <b>3,000+ active users</b> with real-time analytics.</li>
-                <li>Designed secure RESTful APIs between distributed platforms — improved data sync speed by <b>~40%</b>.</li>
-                <li>Created reusable form-processing modules, cutting admin handling time by <b>~30%</b>.</li>
-                <li>Refactored high-load MySQL queries &amp; indexing, achieving up to <b>30% faster</b> responses.</li>
+                <li>Build and maintain <b>Medhiwa</b>, a healthcare platform (Laravel, Node.js, TypeScript, React, MySQL, AWS) used by <b>3,000+ active users</b>.</li>
+                <li>Developed the <b>Patient Portal</b> end to end: Node.js/Express + TypeScript backend and React frontend.</li>
+                <li>Designed <b>20+ secure REST APIs</b> between distributed platforms, improving data sync speed by <b>~40%</b>.</li>
+                <li>Integrated <b>AdvancedMD EHR, RingCentral and Twilio</b>; built real-time patient–staff chat with WebSockets (Laravel Reverb).</li>
+                <li>Moved document storage to <b>Amazon S3</b> and deployed on <b>AWS (EC2, S3, Lambda, RDS)</b> via GitHub Actions CI/CD; upgraded MySQL 5.6 → 8.0.</li>
+                <li>Cut API response times by up to <b>30%</b> through refactoring, indexing and query restructuring.</li>
+                <li>Led the Patient Portal module, reviewed pull requests and guided junior developers.</li>
               </ul>
             </div>
           </div>
@@ -189,8 +192,9 @@
               <div class="tl-top"><h3>Software Developer</h3><span class="tl-date">Mar 2023 — Aug 2024</span></div>
               <p class="tl-org">Great Place IT Services · Nagpur, India</p>
               <ul>
-                <li>Redesigned database schemas to accelerate data retrieval by <b>25%</b> for daily concurrent users.</li>
-                <li>Reinforced backend layers with REST APIs, decreasing service latency by <b>35%</b>.</li>
+                <li>Built and maintained <b>Laravel and CakePHP</b> backends across <b>5+ client apps</b> serving <b>100+ enterprise clients</b>.</li>
+                <li>Delivered <b>Node.js/Express services and React components</b>; engineered <b>15+ REST APIs</b>, cutting latency by <b>35%</b>.</li>
+                <li>Redesigned MySQL schemas (<b>+25%</b> retrieval speed) and optimized React interfaces (<b>+20%</b> rendering).</li>
                 <li>Resolved <b>50+ production issues</b>, lowering customer-reported incidents by <b>25%</b>.</li>
                 <li>Supported <b>15+ releases</b> with 100% backward compatibility, reducing deployment risk.</li>
               </ul>
@@ -238,8 +242,8 @@
               <h2 class="section-title">Education</h2>
             </div>
             <div class="edu-card">
-              <h3>Master of Science (M.Sc.)</h3>
-              <p class="edu-school">St. Francis De Sales College</p>
+              <h3>M.Sc. Organic Chemistry (Grade A)</h3>
+              <p class="edu-school">St. Francis De Sales College, RTM Nagpur University</p>
               <p class="edu-loc">Nagpur, India</p>
             </div>
           </div>
@@ -265,7 +269,7 @@
         <div class="contact-card reveal">
           <span class="section-tag">07 — Contact</span>
           <h2 class="section-title">Let's build something together</h2>
-          <p class="contact-lead">Open to backend engineering roles and freelance projects. Send a message — it lands straight in my inbox.</p>
+          <p class="contact-lead">Open to Backend and Full Stack roles (Laravel · Node.js · React) — remote, hybrid or on-site. Send a message — it lands straight in my inbox.</p>
 
           @if (session('status'))
             <div class="alert">{{ session('status') }}</div>

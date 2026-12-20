@@ -21,7 +21,7 @@ return [
 
     'owner' => [
         'name'     => 'Shikha Singh',
-        'role'     => 'Backend Software Engineer',
+        'role'     => 'Full Stack Software Engineer',
         'email'    => 'shikhadg432@gmail.com',
         'phone'    => '+91 95886 72033',
         'linkedin' => 'https://www.linkedin.com/in/shikha-singh-a9154923a/',

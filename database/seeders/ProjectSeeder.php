@@ -11,6 +11,18 @@ class ProjectSeeder extends Seeder
     {
         $projects = [
             [
+                'title'       => 'SplitMoney',
+                'slug'        => 'splitmoney',
+                'category'    => 'Expense-Splitting App (personal project)',
+                'icon'        => '💸',
+                'year'        => 'Personal project',
+                'summary'     => 'Splitwise-style app: Laravel 12 REST API serving a React + Inertia web client, 210 PHPUnit tests.',
+                'description' => 'Built a Splitwise-style app with one Laravel 12 REST API (Sanctum tokens, OTP login) serving a React + Inertia web client. Implemented groups, invitations, multiple split types (including itemised), settlements, recurring expenses, receipts, reminders, export and insights. Money is stored as integer minor units with per-currency precision for ~50 currencies, and the app is covered by 210 PHPUnit tests. Code: https://github.com/shikhadg/splitmoney',
+                'tech'        => ['Laravel 12', 'React', 'Inertia', 'Sanctum', 'MySQL', 'Tailwind', 'PHPUnit'],
+                'metrics'     => ['210 PHPUnit tests', '~50 currencies', '13 API controllers'],
+                'sort_order'  => 5,
+            ],
+            [
                 'title'       => 'Medhiwa',
                 'slug'        => 'medhiwa',
                 'category'    => 'Healthcare Management System',
@@ -18,14 +30,14 @@ class ProjectSeeder extends Seeder
                 'year'        => '2024 — Present',
                 'summary'     => 'Healthcare platform for patient onboarding, appointments and clinical data management.',
                 'description' => 'Built a healthcare management platform supporting patient onboarding, appointment workflows and clinical data management. Implemented patient profiles, visit history, consultation records and follow-up tracking. Developed 20+ RESTful APIs for secure communication between hospital modules, deployed on AWS EC2 with secure medical document storage on Amazon S3.',
-                'tech'        => ['Laravel', 'PHP', 'MySQL', 'REST APIs', 'AWS EC2', 'Amazon S3', 'AJAX'],
+                'tech'        => ['Laravel', 'Node.js', 'TypeScript', 'React', 'MySQL', 'REST APIs', 'AWS'],
                 'metrics'     => ['20+ RESTful APIs', 'AWS EC2 + S3', 'Secure clinical data'],
                 'sort_order'  => 1,
             ],
             [
                 'title'       => 'Demostop',
                 'slug'        => 'demostop',
-                'category'    => 'Digital Service Platform',
+                'category'    => 'Digital Service Platform · Saman Technosys',
                 'icon'        => '🛠️',
                 'year'        => '2024 — 2025',
                 'summary'     => 'Custom admin panel and real-time backend workflows for managing users, services and content.',
@@ -37,7 +49,7 @@ class ProjectSeeder extends Seeder
             [
                 'title'       => 'Rider Rally',
                 'slug'        => 'rider-rally',
-                'category'    => 'Event & Identity Platform',
+                'category'    => 'Event & Identity Platform · Saman Technosys',
                 'icon'        => '🏍️',
                 'year'        => '2024 — 2025',
                 'summary'     => 'Authentication, QR-based identity verification and reporting for 300+ participants.',

@@ -76,7 +76,7 @@
   /* Typing rotator */
   const rotator = $('#rotator');
   if (rotator) {
-    const words = ['PHP · Laravel', 'REST APIs', 'MySQL · PostgreSQL', 'LAMP Stack', 'AWS · CI/CD'];
+    const words = ['Laravel · PHP', 'Node.js · TypeScript', 'React', 'REST APIs', 'AWS · CI/CD'];
     let wi = 0, ci = 0, deleting = false;
     function type() {
       const word = words[wi];
